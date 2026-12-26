@@ -17,7 +17,8 @@ jobs:
         uses: microsoft/setup-msbuild@v2
 
       - name: Build 32-bit Release
-        run: msbuild nutcracker.sln /p:Configuration=Release /p:Platform=Win32 /p:PlatformToolset=v143
+        run: msbuild nutcracker.sln /p:Configuration=Release /p:Platform=Win32 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0
+
 
       - name: Upload nutcracker.exe
         uses: actions/upload-artifact@v4
